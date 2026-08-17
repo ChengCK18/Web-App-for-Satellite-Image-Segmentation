@@ -1,4 +1,5 @@
 
+
 <div id="top"></div>
 
 
@@ -85,7 +86,7 @@ The main idea of this project is to construct a website that allows user to sele
 
 
 ### Prerequisites
-Define the following in .env file as 'REACT_APP_GOOGLE_MAP_API_KEY' (Frontend folder) and 'WEB_URL' (Backend folder)respectively
+Define the following in .env file as 'REACT_APP_GOOGLE_MAP_API_KEY' (Frontend folder) and 'WEB_URL' (Backend folder)respectively; the Backend folder .env file should also define 'PORT' as 3001.
 <ul>
 <li>A google map javascript API key
 <li>Website URL to retrieve (256px x 256px)satellite image based on longitude and latitude. (Scrapping code needs to be modified accordingly)
